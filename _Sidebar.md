@@ -1,1 +1,2 @@
-The sidebar.
+# The sidebar.
+
